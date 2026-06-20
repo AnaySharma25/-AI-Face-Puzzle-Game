@@ -1,4 +1,4 @@
-Day 20 - AI Powered Face Puzzle Game
+AI Powered Face Puzzle Game
 
 Objective
 
